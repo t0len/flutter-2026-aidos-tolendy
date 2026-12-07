@@ -6,10 +6,10 @@ A first-year student moving into the dormitory. **DormCart lets a student pick w
 ## Features (each a folder under `lib/features/`)
 | Feature | What it does | Owner |
 |---|---|---|
-| `catalog` | catalogue from dummyjson.com: infinite scroll, search-as-you-type, detail, offline cache | YOUR NAME |
-| `plans` | my plan: full CRUD on MockAPI, joined with catalogue prices, filter, totals | YOUR NAME |
-| `auth` | login with a real JWT (dummyjson `/auth/login`), token in secure storage, 401 → login | YOUR NAME |
-| `settings` | profile photo (camera), dark mode, default filter, onboarding, About | YOUR NAME |
+| `catalog` | catalogue from dummyjson.com: infinite scroll, search-as-you-type, detail, offline cache | Tolendy Aidos |
+| `plans` | my plan: full CRUD on MockAPI, joined with catalogue prices, filter, totals | Tolendy Aidos |
+| `auth` | login with a real JWT (dummyjson `/auth/login`), token in secure storage, 401 → login | Tolendy Aidos |
+| `settings` | profile photo (camera), dark mode, default filter, onboarding, About | Tolendy Aidos |
 
 ## Screens (9)
 | # | Screen | Shows | States |
@@ -35,7 +35,7 @@ A first-year student moving into the dormitory. **DormCart lets a student pick w
 token → `flutter_secure_storage`; dark mode, default filter, onboarding flag, photo path → `shared_preferences`; first catalogue page → JSON file in the documents directory (with its save time); profile photo → documents directory. **Device feature:** the camera (`image_picker` behind `permission_handler`).
 
 ## Split
-Solo project: **YOUR NAME** owns every feature, `core/`, the tests and the release, and demos the whole flow — login, search and scroll, offline banner, detail, add / edit / delete a plan, totals, dark mode, photo, About in release.
+Solo project: **Tolendy Aidos** owns every feature, `core/`, the tests and the release, and demos the whole flow — login, search and scroll, offline banner, detail, add / edit / delete a plan, totals, dark mode, photo, About in release.
 
 ## Risks
 1. **MockAPI is down or its free limits are hit** → the app runs with `USE_FAKES=true` (deterministic fakes for every screen); a local Mockoon with the same `plans` route is the fallback for development.

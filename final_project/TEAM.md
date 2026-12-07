@@ -1,19 +1,19 @@
 # TEAM
 
-> Solo project (approved by the instructor). Replace **YOUR NAME** with your name and GitHub login.
+> Solo project: **Tolendy Aidos** ([@t0len](https://github.com/t0len)) owns and answers for everything.
 
 ## Owners
 One person owns and answers for every folder.
 
 | Area | Owner |
 |---|---|
-| `lib/features/catalog/` + `test/features/catalog/` | YOUR NAME |
-| `lib/features/plans/` + `test/features/plans/` | YOUR NAME |
-| `lib/features/auth/` + `test/features/auth/` | YOUR NAME |
-| `lib/features/settings/` + `test/features/settings/` | YOUR NAME |
-| `lib/core/` (api, storage, ui, app, env) + `lib/main.dart` + tests | YOUR NAME |
-| `tool/check_layers.sh`, `analysis_options.yaml` | YOUR NAME |
-| Release: `android/`, `ios/`, signing, `env/`, `CHANGELOG.md`, GitHub Releases | YOUR NAME |
+| `lib/features/catalog/` + `test/features/catalog/` | Tolendy Aidos |
+| `lib/features/plans/` + `test/features/plans/` | Tolendy Aidos |
+| `lib/features/auth/` + `test/features/auth/` | Tolendy Aidos |
+| `lib/features/settings/` + `test/features/settings/` | Tolendy Aidos |
+| `lib/core/` (api, storage, ui, app, env) + `lib/main.dart` + tests | Tolendy Aidos |
+| `tool/check_layers.sh`, `analysis_options.yaml` | Tolendy Aidos |
+| Release: `android/`, `ios/`, signing, `env/`, `CHANGELOG.md`, GitHub Releases | Tolendy Aidos |
 
 ## Backends
 | Resource | Service | Base URL |

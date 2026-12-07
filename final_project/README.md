@@ -48,22 +48,22 @@ Signing: `android/key.properties` + `android/app/dormcart-release.jks` (both git
 ## Team
 | Person | Owns |
 |---|---|
-| YOUR NAME | everything: catalog, plans, auth, settings, core, tests, release (solo project) |
+| Tolendy Aidos | everything: catalog, plans, auth, settings, core, tests, release (solo project) |
 
 Details: [TEAM.md](TEAM.md) · Proposal: [PROPOSAL.md](PROPOSAL.md) · **[Decisions](docs/decisions.md)** · [Packages](docs/packages.md) · [Changelog](CHANGELOG.md)
 
 ## Decisions
 The full table with the rejected alternatives is in [docs/decisions.md](docs/decisions.md).
-1. The catalogue comes from dummyjson.com because it has its own paging, its own search, nested objects and a real JWT login. — YOUR NAME
-2. Scrolling and debounced search (400 ms) both go to the API; nothing is filtered locally. — YOUR NAME
-3. A generation counter in `CatalogNotifier` drops answers to an old query instead of cancelling requests. — YOUR NAME
-4. Only the first unfiltered catalogue page is cached, as JSON with `savedAt`, in the documents directory. — YOUR NAME
-5. Errors are one sealed `ApiException`, so every screen handles every case through an exhaustive `switch`. — YOUR NAME
-6. Plans live on MockAPI.io, which works over HTTPS from the emulator and the phone with no setup. — YOUR NAME
-7. After every create, update or delete the plan is reloaded from the server, so the list never shows a guess. — YOUR NAME
-8. The join `PlanLine(plan, product?)` lives in a model, and each product price is fetched once and kept in a map. — YOUR NAME
-9. Any 401 calls `AuthNotifier.sessionExpired()` through a callback that `main.dart` hands to each notifier. — YOUR NAME
-10. The token is kept in `flutter_secure_storage`, while the settings and the photo path go to `shared_preferences`. — YOUR NAME
+1. The catalogue comes from dummyjson.com because it has its own paging, its own search, nested objects and a real JWT login. — Tolendy Aidos
+2. Scrolling and debounced search (400 ms) both go to the API; nothing is filtered locally. — Tolendy Aidos
+3. A generation counter in `CatalogNotifier` drops answers to an old query instead of cancelling requests. — Tolendy Aidos
+4. Only the first unfiltered catalogue page is cached, as JSON with `savedAt`, in the documents directory. — Tolendy Aidos
+5. Errors are one sealed `ApiException`, so every screen handles every case through an exhaustive `switch`. — Tolendy Aidos
+6. Plans live on MockAPI.io, which works over HTTPS from the emulator and the phone with no setup. — Tolendy Aidos
+7. After every create, update or delete the plan is reloaded from the server, so the list never shows a guess. — Tolendy Aidos
+8. The join `PlanLine(plan, product?)` lives in a model, and each product price is fetched once and kept in a map. — Tolendy Aidos
+9. Any 401 calls `AuthNotifier.sessionExpired()` through a callback that `main.dart` hands to each notifier. — Tolendy Aidos
+10. The token is kept in `flutter_secure_storage`, while the settings and the photo path go to `shared_preferences`. — Tolendy Aidos
 
 ## Pre-release checklist (14 boxes)
 - [x] 1. `flutter analyze` — 0 issues

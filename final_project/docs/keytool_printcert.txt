@@ -1,0 +1,5 @@
+apksigner verify --print-certs app-arm64-v8a-release.apk (v1.0.0)
+Signer #1 certificate DN: CN=DormCart, OU=Mobile Development, O=KBTU, C=KZ
+Signer #1 certificate SHA-256 digest: 9973dfe4de64176c4c94e4af3252e74f668aafbf99917cf3a58ccb18c64d5799
+Signer #1 certificate SHA-1 digest: c44dbb41943fe2de77cb25e0760ec4f25dc5c2bc
+Signer #1 certificate MD5 digest: 26ffe7b2856a4ec06ceec48b6d5cb78d

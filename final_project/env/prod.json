@@ -1,0 +1,7 @@
+{
+  "ENV_NAME": "prod",
+  "USE_FAKES": "false",
+  "CATALOG_HOST": "dummyjson.com",
+  "PLANS_HOST": "6b15aadb4dc1db2e1e16ebc7.mockapi.io",
+  "PLANS_PATH": "/api/v1/plans"
+}

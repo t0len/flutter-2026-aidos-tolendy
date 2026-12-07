@@ -1,0 +1,14 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+
+linter:
+  rules:
+    - avoid_print
+    - unawaited_futures
+    - prefer_single_quotes
+    - prefer_const_constructors
